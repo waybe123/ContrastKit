@@ -1,0 +1,5 @@
+recursive-include docs *
+recursive-include benchmarks *.py *.json
+recursive-include examples *.py *.jsonl
+recursive-include configs *.json
+include SECURITY.md THIRD_PARTY.md CONTRIBUTING.md CHANGELOG.md

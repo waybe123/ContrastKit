@@ -1,0 +1,1 @@
+{"method":"simclr","steps":120,"batch":64,"seed":7,"dataset":"digits"}

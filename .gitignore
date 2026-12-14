@@ -1,0 +1,13 @@
+.venv/
+*.egg-info/
+*.pyc
+__pycache__/
+.coverage*
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+runs/
+*.safetensors
+*.pt
+.env
